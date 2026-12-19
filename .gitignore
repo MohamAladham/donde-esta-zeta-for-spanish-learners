@@ -1,0 +1,8 @@
+# dist/audio/ (recorded voices, ~225 MB) IS tracked: GitHub Pages serves it with dist/index.html
+.DS_Store
+__pycache__/
+node_modules/
+# project rules and working docs stay local
+docs/
+CLAUDE.md
+RULES.md
